@@ -22,7 +22,7 @@
   - **Default**: `op`
   - **Description**: Allows reloading the plugin configuration using `/momentum reload`.
 
-### Multiplier Permissions
+### Multiplier Permissions (After v1.2.0)
 - `momentum.multiplier`
   - **Default**: `false`
   - **Description**: Parent node for all multiplier permissions. Granting this alone does nothing.
