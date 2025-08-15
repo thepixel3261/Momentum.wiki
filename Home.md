@@ -33,7 +33,7 @@ Momentum rewards your players based on active playtime. The longer they play (an
 - Configuration (config.yml): [Configuration](https://github.com/thepixel3261/Momentum/wiki/Configuration)
 - Rewards (rewards.yml): [Rewards](https://github.com/thepixel3261/Momentum/wiki/Rewards)
 - Multipliers and recycling: [Multipliers-Recycling](https://github.com/thepixel3261/Momentum/wiki/Recycling‐and‐Multipliers)
-- Commands & Permissions: [Commands and Permissions](Commands-and-Permissions)
+- Commands & Permissions: [Commands and Permissions](https://github.com/thepixel3261/Momentum/wiki/Commands‐and‐Permissions)
 - Placeholders (PlaceholderAPI): [Placeholders](https://github.com/thepixel3261/Momentum/wiki/Placeholders)
 - Language Support: [Language](https://github.com/thepixel3261/Momentum/wiki/Language‐Support)
 - Architecture overview: [Architecture](https://github.com/thepixel3261/Momentum/wiki/Architecture)
