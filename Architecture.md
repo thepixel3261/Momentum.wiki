@@ -91,8 +91,3 @@ This page explains how the main components of Momentum fit together at runtime.
 ## Timers
 - Reward checker: every 60s (1 minute)
 - AFK checker: every 10s
-
-## Extensibility tips
-- New reward types: add new sealed subclass to `RewardAction` and extend the executor in `RewardManager` and loader in `ConfigLoader`.
-- GUI customization: edit GUI templates in `config.yml` and expand rendering in `MomentumMenu`.
-- Cross-server logic: adjust Redis keys/TTL in `RedisManager` to fit your network needs.
