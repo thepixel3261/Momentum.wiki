@@ -29,16 +29,16 @@ Momentum rewards your players based on active playtime. The longer they play (an
 6) Use `/momentum` in‑game to open the GUI
 
 ## Documentation
-- Installation: [Installation](Installation.md)
-- Configuration (config.yml): [Configuration](Configuration.md)
-- Rewards (rewards.yml): [Rewards](Rewards.md)
-- Multipliers and recycling: [Multipliers-Recycling](Recycling-and-Multipliers.md)
-- Commands & Permissions: [Commands and Permissions](Commands-and-Permissions.md)
-- Placeholders (PlaceholderAPI): [Placeholders](Placeholders.md)
-- Language Support: [Language](Language-Support.md)
-- Architecture overview: [Architecture](Architecture.md)
-- Redis setup: [Redis Setup](Redis-Setup.md)
-- Troubleshooting: [Troubleshooting](Troubleshooting.md)
+- Installation: [Installation](Installation)
+- Configuration (config.yml): [Configuration](Configuration)
+- Rewards (rewards.yml): [Rewards](Rewards)
+- Multipliers and recycling: [Multipliers-Recycling](Recycling-and-Multipliers)
+- Commands & Permissions: [Commands and Permissions](Commands-and-Permissions)
+- Placeholders (PlaceholderAPI): [Placeholders](Placeholders)
+- Language Support: [Language](Language-Support)
+- Architecture overview: [Architecture](Architecture)
+- Redis setup: [Redis Setup](Redis-Setup)
+- Troubleshooting: [Troubleshooting](Troubleshooting)
 
 ## Requirements
 - Minecraft: 1.21.x
