@@ -29,16 +29,16 @@ Momentum rewards your players based on active playtime. The longer they play (an
 6) Use `/momentum` in‑game to open the GUI
 
 ## Documentation
-- Installation: [Installation](Installation)
-- Configuration (config.yml): [Configuration](Configuration)
-- Rewards (rewards.yml): [Rewards](Rewards)
-- Multipliers and recycling: [Multipliers-Recycling](Recycling-and-Multipliers)
+- Installation: [Installation](https://github.com/thepixel3261/Momentum/wiki/Installation)
+- Configuration (config.yml): [Configuration](https://github.com/thepixel3261/Momentum/wiki/Configuration)
+- Rewards (rewards.yml): [Rewards](https://github.com/thepixel3261/Momentum/wiki/Rewards)
+- Multipliers and recycling: [Multipliers-Recycling](https://github.com/thepixel3261/Momentum/wiki/Recycling‐and‐Multipliers)
 - Commands & Permissions: [Commands and Permissions](Commands-and-Permissions)
-- Placeholders (PlaceholderAPI): [Placeholders](Placeholders)
-- Language Support: [Language](Language-Support)
-- Architecture overview: [Architecture](Architecture)
-- Redis setup: [Redis Setup](Redis-Setup)
-- Troubleshooting: [Troubleshooting](Troubleshooting)
+- Placeholders (PlaceholderAPI): [Placeholders](https://github.com/thepixel3261/Momentum/wiki/Placeholders)
+- Language Support: [Language](https://github.com/thepixel3261/Momentum/wiki/Language‐Support)
+- Architecture overview: [Architecture](https://github.com/thepixel3261/Momentum/wiki/Architecture)
+- Redis setup: [Redis Setup](https://github.com/thepixel3261/Momentum/wiki/Redis‐Setup)
+- Troubleshooting: [Troubleshooting](https://github.com/thepixel3261/Momentum/wiki/Troubleshooting)
 
 ## Requirements
 - Minecraft: 1.21.x
