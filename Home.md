@@ -32,7 +32,7 @@ Momentum rewards your players based on active playtime. The longer they play (an
 - Installation: [Installation](Installation)
 - Configuration (config.yml): [Configuration](Configuration)
 - Rewards (rewards.yml): [Rewards](Rewards)
-- Multipliers and recycling: [Multipliers-Recycling](Recycling‐and‐Multipliers)
+- Multipliers and recycling: [Multipliers-Recycling](Recycling-and-Multipliers)
 - Commands & Permissions: [Commands and Permissions](Commands-and-Permissions)
 - Placeholders (PlaceholderAPI): [Placeholders](Placeholders)
 - Language Support: [Language](Language-Support)
