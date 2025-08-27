@@ -1,49 +1,42 @@
-# Momentum Wiki
+# 🧠 Welcome to the **Momentum Wiki**
 
-Welcome to the Momentum plugin wiki. This documentation explains how to install, configure, and operate Momentum on your Paper/Bukkit server, along with an overview of the internal architecture.
+Momentum is a **Minecraft rewards plugin** that encourages player activity by granting **progressive, time-based rewards**.  
+It’s fully configurable, lightweight, and extensible — designed for both **server administrators** and **developers**.
 
-- Project repository: https://github.com/thepixel3261/Momentum
-- Latest release: https://github.com/thepixel3261/Momentum/releases/latest
-- Modrinth page: https://modrinth.com/plugin/momentum-rewards
-- MomentumHQ Discord: https://discord.com/invite/J8H8qJG3qw
+---
 
-## What is Momentum?
-Momentum rewards your players based on active playtime. The longer they play (and are not AFK), the more reward tiers they unlock. Rewards include Vault money, XP, console commands, sounds, and particle effects. A built‑in GUI lets players view progress and claim rewards.
+## ✨ What Momentum Offers
 
-## Key Features
-- Reward tiers unlock based on active minutes
-- AFK detection pauses progress
-- Session continues across server switches (optional Redis)
-- Fully configurable `config.yml` and `rewards.yml`
-- GUI to view and claim rewards
-- PlaceholderAPI placeholders
-- Vault economy support
-- Free and open source (AGPL-3.0-or-later)
+- ⏳ **Time-Based Rewards**  
+  Players unlock rewards simply by staying active on your server.
 
-## Quick Start
-1) Place Momentum jar in `/plugins`
-2) Install Vault and an economy plugin (CMI, EssentialsX, etc.)
-3) (Optional) Configure Redis for cross‑server sessions
-4) Start the server to generate default configs
-5) Edit `plugins/Momentum/config.yml` and `plugins/Momentum/rewards.yml`
-6) Use `/momentum` in‑game to open the GUI
+- 💤 **AFK Detection**  
+  Reward timers pause when a player goes AFK — ensuring fairness.
 
-## Documentation
-- Installation: [Installation](https://github.com/thepixel3261/Momentum/wiki/Installation)
-- Configuration (config.yml): [Configuration](https://github.com/thepixel3261/Momentum/wiki/Configuration)
-- Rewards (rewards.yml): [Rewards](https://github.com/thepixel3261/Momentum/wiki/Rewards)
-- Multipliers and recycling: [Multipliers-Recycling](https://github.com/thepixel3261/Momentum/wiki/Recycling‐and‐Multipliers)
-- Commands & Permissions: [Commands and Permissions](https://github.com/thepixel3261/Momentum/wiki/Commands‐and‐Permissions)
-- Placeholders (PlaceholderAPI): [Placeholders](https://github.com/thepixel3261/Momentum/wiki/Placeholders)
-- Language Support: [Language](https://github.com/thepixel3261/Momentum/wiki/Language‐Support)
-- Architecture overview: [Architecture](https://github.com/thepixel3261/Momentum/wiki/Architecture)
-- Redis setup: [Redis Setup](https://github.com/thepixel3261/Momentum/wiki/Redis‐Setup)
-- Troubleshooting: [Troubleshooting](https://github.com/thepixel3261/Momentum/wiki/Troubleshooting)
+- 🛠️ **Custom Reward Tiers**  
+  Define unlimited tiers with unique unlock times, items, commands, and effects.
 
-## Requirements
-- Minecraft: 1.21.x
-- Server: Paper/Bukkit
-- Java: 21+
-- Vault (recommended) + economy plugin
-- PlaceholderAPI (optional)
-- Redis (optional, for cross‑server)
+- 🔄 **Recycling System**  
+  Players can reset their progress for **permanent multipliers**, adding replayability.
+
+- 🧩 **Extensible Actions**  
+  Reward players with items, money, XP, particles, commands, titles, and much more.
+
+- 📦 **Developer API**  
+  A clean, well-documented API for creating addons and custom integrations.
+
+---
+
+## 📚 How to Use This Wiki
+
+👉 Use the sidebar to explore guides and documentation:
+- **Getting Started** — Installation and quick setup.
+- **Configuration** — Learn how to customize rewards and behavior.
+- **Language Support** — Add or modify translations.
+- **Developer Guide** — API usage, examples, and addon creation.
+
+Whether you’re a **server owner** looking to configure rewards or a **developer** extending Momentum with custom addons, you’ll find everything you need here.
+
+---
+
+⚡ Ready to start? → [Installation Guide](./Installation)
