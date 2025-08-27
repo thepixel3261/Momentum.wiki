@@ -42,4 +42,4 @@ Actions are the core of the reward system. When a player claims a tier, all the 
 *   **`lore`** (Optional): A list of strings to display as the lore for this action if `visible` is `true`.
 
 
-You can also create your own custom action types using the [Creating Custom Reward Actions](./Creating-Custom-Reward-Actions.md).
+You can also create your own custom action types using the [Creating Custom Reward Actions](./https://github.com/thepixel3261/Momentum/wiki/Creating‐Custom‐Reward‐Actions).
