@@ -79,4 +79,4 @@ tier_item:
 ## Rewards Configuration (`rewards.yml`)
 
 This is where you define the reward tiers that players can unlock. You can create as many tiers as you want.
-[Reward Config](./Reward-Tiers)
+[Reward Config](./Rewards)
