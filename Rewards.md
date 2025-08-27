@@ -1,88 +1,45 @@
-# Rewards (rewards.yml)
+# Reward Tiers (`rewards.yml`)
 
-Define reward tiers and the actions executed when a tier is claimed. The file lives at `plugins/Momentum/rewards.yml`.
+This file is where you define the reward tiers that players can unlock. You can create as many tiers as you want.
 
-## Structure
-```
+## Tier Structure
+
+Each tier has a unique name and a set of properties that define its behavior.
+
+```yaml
 tiers:
-  <Tier Display Name>:
-    id: <int>
-    unlockAfterMinutes: <int>
-    materialLocked: <MATERIAL>
-    material: <MATERIAL>            # Unlocked material (GUI currently uses defaults; optional)
-    materialClaimed: <MATERIAL>
-    actions:
-      - type: money
-        amount: <double>
+  Tier_1: # The name of the tier
+    id: 1 # A unique numerical ID for this tier
+    unlockAfterMinutes: 60 # Time in minutes a player must play to unlock this tier
+    materialLocked: "BARRIER" # The material to display when the tier is locked
+    materialUnlocked: "CHEST" # The material to display when the tier is unlocked but not claimed
+    materialClaimed: "ENDER_CHEST" # The material to display after the tier has been claimed
+    actions: # A list of actions to execute when the reward is claimed
+      - type: "command"
+        command: "give %player% diamond 10"
         visible: true
         lore:
-          - "&eCustom line"
-      - type: xp
-        amount: <int>
-      - type: command
-        command: "give %player% diamond 1"
-        visible: false
-      - type: sound
-        sound: "ENTITY_PLAYER_LEVELUP"
-        volume: 1.0
-        pitch: 1.2
-      - type: particle
-        particle: "VILLAGER_HAPPY"
-        count: 10
-        lore:
-          - "&aA cool particle effect!"
+          - "&7Gives you 10 diamonds."
 ```
 
-Notes
-- `id` must be unique per tier and is used internally to track unlock/claim state.
-- `unlockAfterMinutes` controls when the tier becomes claimable (active minutes, not counting AFK time).
-- `materialLocked`, `material`, `materialClaimed` are optional visuals for tiers. Valid values are Bukkit `Material` names.
-- `actions` are executed at claim time in the order listed.
+## Tier Properties
 
-## Action types
-- `money`
-  - Keys: `amount` (double)
-  - Requires Vault + economy plugin. Deposits money into the player account.
-- `xp`
-  - Keys: `amount` (int). Gives raw experience points to the player.
-- `command`
-  - Keys: `command` (string). Runs from console. Supports `%player%` placeholder for the player name.
-- `sound`
-  - Keys: `sound` (Bukkit Sound enum name), `volume` (float), `pitch` (float). Plays at player location.
-- `particle`
-  - Keys: `particle` (Bukkit Particle enum name), `count` (int). Spawns at player location.
+*   **`id`** (Required): A unique integer that identifies the tier. This is used for tracking player progress.
+*   **`unlockAfterMinutes`** (Required): The total number of minutes a player must have played on the server to unlock this tier.
+*   **`materialLocked`**: The Minecraft item material to show in the GUI when the tier is locked.
+*   **`materialUnlocked`**: The material to show when the tier is unlocked but has not yet been claimed.
+*   **`materialClaimed`**: The material to show after the player has claimed the reward.
+*   **`actions`**: A list of actions to perform when the reward is claimed.
 
-## Visibility and custom lore
-- `visible` (bool, default `true`): if false, the action runs but does not appear in the GUI's rewards list.
-- `lore` (list of strings, optional): if present, it replaces the default auto-generated line for this action in the GUI.
+## Actions
 
-## Example
-```
-tiers:
-  Tier 1:
-    id: 1
-    unlockAfterMinutes: 30
-    materialLocked: GRAY_DYE
-    material: DIAMOND
-    materialClaimed: GLASS_PANE
-    actions:
-      - type: money
-        amount: 100
-      - type: xp
-        amount: 50
-        lore:
-          - "&b+50 Experience Points"
-          - "&7- Level up your skills!"
-      - type: command
-        command: "give %player% diamond 1"
-        visible: false
-      - type: sound
-        sound: "ENTITY_PLAYER_LEVELUP"
-        volume: 1.0
-        pitch: 1.2
-      - type: particle
-        particle: "VILLAGER_HAPPY"
-        count: 10
-        lore:
-          - "&a- A cool particle effect!"
-```
+Actions are the core of the reward system. When a player claims a tier, all the actions listed under it are executed.
+
+### Common Action Properties
+
+*   **`type`** (Required): The type of action to perform.
+*   **`visible`** (Optional, default: `true`): If `true`, this action will be displayed in the item's lore in the GUI.
+*   **`lore`** (Optional): A list of strings to display as the lore for this action if `visible` is `true`.
+
+
+You can also create your own custom action types using the [Creating Custom Reward Actions](./Creating-Custom-Reward-Actions.md).
