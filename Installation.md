@@ -29,6 +29,6 @@ Follow these steps to install **Momentum** on your Minecraft server.
     - **for more information about the config files, see the [Configuration](./Configuration) guide.**
 5. Restart your server to apply changes or do /momentum reload (May not reload everything).
 
-* **For more information to set up read [Commands and Permissions](https://github.com/thepixel3261/Momentum/wiki/Creating‐Custom‐Reward‐Actions)**
+* **For more information to set up read [Commands and Permissions](https://github.com/thepixel3261/Momentum/wiki/Commands‐and‐Permissions)**
 ---
 
