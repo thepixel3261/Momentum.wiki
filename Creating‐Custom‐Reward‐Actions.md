@@ -6,7 +6,7 @@ This guide will walk you through creating a custom reward action that displays a
 
 ## 0. Set up Momentum as a dependency
 
-To do that read [For Developers](./For-Developers)
+To do that read [For Developers](https://github.com/thepixel3261/Momentum/wiki/For‐Developers)
 
 
 ## 1. The `RewardActionExecutor` Interface
